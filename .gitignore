@@ -1,0 +1,9 @@
+# Archivos ocultos del sistema (macOS/Windows)
+.DS_Store
+Thumbs.db
+.env
+
+# Entornos virtuales o cachés
+.venv/
+__pycache__/
+*.pyc
